@@ -1,0 +1,100 @@
+# --->NEW_NEW_NEW_Version
+# git ignore file for Keil&IAR Project
+
+# µVision 5 and µVision 4 Project screen layout file
+*.uvguix.*
+*.uvgui.*
+
+# Listing Files
+*.i
+*.lst
+*.m51
+*.m66
+*.map
+
+# IAR Files
+*.xcl
+*.pbi
+
+# IAR Debug Obj  
+**/Obj/*.pbd  
+**/Obj/*.pbd.*  
+**/Obj/*.pbi  
+**/Obj/*.pbi.*
+
+# Object Files
+*.axf
+*.b[0-2][0-9]
+*.b3[0-1]
+*.bak
+*.build_log.htm
+*.crf
+*.d
+*.dep
+*.elf
+*.htm
+*.iex
+*.lnp
+*.o
+*.obj
+*.sbr
+
+# Firmware Files
+*.h86
+*.hex
+
+# Build Files
+.bat
+
+# Debugger Files
+.ini
+
+# JLink Files
+JLinkLog.txt
+
+# Other Files
+
+=======
+GPATH*
+GRTAGS*
+GTAGS*
+.vscode/
+
+*.cmf
+*.hex
+*.hxl
+*.map
+*.obj
+*.p1
+*.pre
+*.rlf
+*.sdb
+*.sym
+*.inf
+# uVision generated files
+*.uvopt
+*.uvgui.*
+*.uvguix.*
+*.TMP
+*.scvd
+*.dbgconf
+
+*.plg
+*.map
+*.lst
+*.lnp
+*.htm
+*.dep
+*.d
+*.o
+*.s
+*.crf
+*.bak
+
+*.axf
+*.S19
+*.hex
+*.dep
+*.FLM
+*.iex
+
